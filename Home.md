@@ -20,3 +20,4 @@ Welcome to the color-family wiki!
 | `test`     | Test code added |
 | `comment`  | Necessary comments added or modified    |
 | `typo`     | Typo correction    |
+| `build`    | Build configuration modified    |
